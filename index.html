@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>인하공업전문학교</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>인하공업전문학교</h1>
+        <nav>
+      <a href="about.html">학교소개</a>
+      <a href="department.html">학과안내</a>
+      <a href="admission.html">입학안내</a>
+      <a href="community.html">커뮤니티</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="slider">
+      <div class="slides" id="slides">
+        <div class="slide">
+          <h2 class="big">Moving Forward!</h2>
+          <p>너의 다음 걸음을 응원하는 대학</p>
+        </div>
+        <div class="slide">
+          <h2>현장 중심 실무 교육</h2>
+          <p>산업 현장에서 바로 쓰는 기술을 배웁니다.</p>
+        </div>
+        <div class="slide">
+          <h2>2027학년도 신입생 모집</h2>
+          <p>여러분의 꿈을 인하공전에서 시작하세요.</p>
+        </div>
+      </div>
+
+      <button class="arrow prev" id="prev">&#10094;</button>
+      <button class="arrow next" id="next">&#10095;</button>
+
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </main>
+
+  <section class="quick" id="quick">
+    <a href="https://ipsi.inhatc.ac.kr" target="_blank">입학 홈페이지</a>
+    <a href="https://www.inhatc.ac.kr/kr/104/subview.do" target="_blank">학과안내</a>
+    <a href="https://portal.inhatc.ac.kr" target="_blank">포털</a>
+    <a href="https://www.inhatc.ac.kr/kr/226/subview.do" target="_blank">수강신청</a>
+    <a href="https://www.inhatc.ac.kr/kr/123/subview.do" target="_blank">학사일정</a>
+  </section>
+
+  <section class="about" id="about">
+    <h3>대학 소개</h3>
+    <div class="about-box">
+      <p class="label">B777 항공실습관</p>
+      <p class="count"><span id="counter" data-target="97096">0</span><small>시간</small></p>
+      <p>비행기 한 대가 캠퍼스에 통째로 들어와 있어요.<br>
+         항공 관련 학과 학생들이 실제 기체로 실습합니다.</p>
+    </div>
+  </section>
+
+  <section class="dept" id="dept">
+    <h3>학과 찾기</h3>
+
+    <div class="filter">
+      <label for="mbti">내 MBTI로 좁혀보기</label>
+      <select id="mbti">
+        <option value="">전체 보기</option>
+        <option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option>
+        <option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option>
+        <option>ISTJ</option><option>ISFJ</option><option>ESTJ</option><option>ESFJ</option>
+        <option>ISTP</option><option>ISFP</option><option>ESTP</option><option>ESFP</option>
+      </select>
+    </div>
+
+    <div class="cards">
+      <div class="card" data-mbti="INTJ INTP ISTJ ENTP">
+        <h4>컴퓨터정보공학과</h4>
+        <p>소프트웨어와 시스템 개발 실무를 배워요.</p>
+      </div>
+      <div class="card" data-mbti="ISTP ESTP INTJ ISTJ ISFP">
+        <h4>기계공학과</h4>
+        <p>설계부터 제작까지 기계 전반을 배워요.</p>
+      </div>
+      <div class="card" data-mbti="ISTJ INTP ISFJ ESTJ">
+        <h4>전기공학과</h4>
+        <p>전력과 전기 제어 기술을 배워요.</p>
+      </div>
+      <div class="card" data-mbti="ESTJ ENTJ ESTP ESFP ISTP">
+        <h4>항공운항과</h4>
+        <p>항공 산업 전문 인재로 성장해요.</p>
+      </div>
+      <div class="card" data-mbti="ESTJ ESFJ ISFJ ISTJ INFP">
+        <h4>물류시스템학과</h4>
+        <p>물건이 움직이는 흐름을 설계해요.</p>
+      </div>
+      <div class="card" data-mbti="ENFJ ENFP ESFJ ESFP ENTJ INFJ ISFP">
+        <h4>항공경영학과</h4>
+        <p>항공 서비스와 경영을 함께 배워요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="notice" id="notice">
+    <h3>공지사항</h3>
+    <ul>
+      <li><a href="#">2027학년도 신입생 수시모집 안내</a><span>2026.12.01</span></li>
+      <li><a href="#">2026학년도 2학기 기말고사 일정 공지</a><span>2026.11.28</span></li>
+      <li><a href="#">겨울방학 계절학기 수강신청 안내</a><span>2026.11.25</span></li>
+      <li><a href="#">교내 장학금 신청 안내</a><span>2026.11.20</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>22212 인천광역시 미추홀구 인하로100</p>
+    <p>대표전화 032-870-2114 · 입학상담 032-870-2404~5</p>
+    <p class="copy">© INHA TECHNICAL COLLEGE (과제용 연습 사이트)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
